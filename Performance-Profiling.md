@@ -1,4 +1,4 @@
-The VS Code REPL includes (profiling)[https://www.julia-vscode.org/docs/dev/userguide/profiler/] functionality to assess runtime and memory allocation issues.
+The VS Code REPL includes [profiling](https://www.julia-vscode.org/docs/dev/userguide/profiler/) functionality to assess runtime and memory allocation issues.
 
 ```julia
 @profview function_to_profile()

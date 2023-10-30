@@ -1,4 +1,4 @@
-The specs for the ADRIA Data Package is contained in this repository: https://github.com/open-AIMS/ADRIA-data-specs
+The specs for ADRIA Data Packages are in this repository: https://github.com/open-AIMS/ADRIA-data-specs
 
 We follow the Data Package specification from Frictionless Data: https://specs.frictionlessdata.io/ 
 

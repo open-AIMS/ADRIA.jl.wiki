@@ -5,11 +5,12 @@ We follow the Data Package specification from Frictionless Data: https://specs.f
 Creating and updating Data Packages is currently done manually. If you need to change an existing Data Package, follow these steps:
 
 - Add/Remove/Change any files and folders you need
-- Update the datapackage.json file. Remember to:
+- Update the datapackage.json file following frictionless data specification. Remember to:
   - Add yourself to the list of contributors if necessary
   - Update the version
   - Update the description if necessary (typically it is not)
   - Update resources section if you removed, added or changed any file/folder
+- Update the README file with the relevant information
 - Update the Data Package folder with the current date
 - If this is a release candidate, add a "_rc" to the end of the Data Package folder name
 

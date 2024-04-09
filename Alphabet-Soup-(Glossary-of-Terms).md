@@ -12,6 +12,14 @@ LTMP - Long-Term Monitoring Program
 A program managed by AIMS involving the long-term survey of hundreds of reefs in the Great Barrier Reef annually since 1985.
 It is the longest continuous temporal record of change in reef communities at this spatial scale.
 
+# General Climate Science
+
+RCP - [Representative Concentration Pathway](https://en.wikipedia.org/wiki/Representative_Concentration_Pathway)  
+Argument for ADRIA `load_domain` and `run_scenarios`
+
+SSP - [Shared Socioeconomic Pathways](https://en.wikipedia.org/wiki/Shared_Socioeconomic_Pathways)
+
+
 # Interventions
 
 MCB - Marine Cloud Brightening

@@ -20,8 +20,14 @@ SRM - Solar Radiation Management (see Marine Cloud Brightening)
 
 # Models
 
-ADRIA - Adaptive Dynamic Reef Intervention Algorithms
+## ADRIA - Adaptive Dynamic Reef Intervention Algorithms
 
-C~Scape - 
+## C~Scape
 
-ReefMod - 
+## ReefMod
+
+ReefMod is a coral ecology model developed at the University of Queensland with more than 20 years of development history. The original ReefMod model was written in MATLAB. ReefMod has been ported to C++ to address issues and concerns around computational efficiency. This port is referred to as the ReefMod Engine (RME).
+
+## CoCoNet
+
+Coral Community Network model developed at CSIRO.

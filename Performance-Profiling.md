@@ -12,3 +12,4 @@ using Profile, PProf
 @pprof function_to_profile()
 ```
 
+There is also [AllocCheck.jl](https://github.com/JuliaLang/AllocCheck.jl) which may be more straightforward to use.

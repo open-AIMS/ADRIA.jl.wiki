@@ -1,3 +1,6 @@
+Basic timing and memory use assessment can be done with [BenchmarkTools.jl](https://juliaci.github.io/BenchmarkTools.jl/dev/).
+
+
 The VS Code REPL includes [profiling](https://www.julia-vscode.org/docs/dev/userguide/profiler/) functionality to assess runtime and memory allocation issues.
 
 ```julia
